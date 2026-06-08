@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* The animation for the moving emoji */
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.animate-breathe {
+  animation: breathe 3s ease-in-out infinite;
+}
+
+body {
+  @apply bg-[#FDFDFF] antialiased;
+}
